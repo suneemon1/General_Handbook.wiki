@@ -9,10 +9,11 @@
 git clone 
 ```
 
-##Wiki一覧
+## Wiki一覧
 
-slackの使い方
-Git & GitHub入門
-有限要素法について
-elmerについて
-Gmsh & GetDPについて
+* slackの使い方
+* Git & GitHub入門
+* 有限要素法について
+* elmer入門
+* Gmsh & GetDP入門
+* tex入門
