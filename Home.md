@@ -13,6 +13,7 @@ git clone
 
 * slackの使い方
 * Git & GitHub入門
+* HPCクラスタについて
 * 有限要素法について
 * elmer入門
 * Gmsh & GetDP入門
