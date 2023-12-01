@@ -14,7 +14,7 @@ git clone https://github.com/suneemon1/General_Handbook.wiki.git
 * slackの使い方
 * Git & GitHub入門
 * HPCクラスタについて
-* 有限要素法について
+* [有限要素法について](c)
 * elmer入門
 * Gmsh & GetDP入門
 * tex入門
