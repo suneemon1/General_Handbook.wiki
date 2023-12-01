@@ -14,7 +14,7 @@ git clone https://github.com/suneemon1/General_Handbook.wiki.git
 * slackの使い方
 * Git & GitHub入門
 * HPCクラスタについて
-* [有限要素法について](https://github.com/suneemon1/General_Handbook/wiki/%E6%9C%89%E9%99%90%E8%A6%81%E7%B4%A0%E6%B3%95%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+* [有限要素法について](https://github.com/suneemon1/General_Handbook/wiki/About-the-finite-element-method)
 * elmer入門
 * Gmsh & GetDP入門
 * tex入門
