@@ -6,7 +6,7 @@
 次のコマンドを使用して、Wikiをコンピュータにダウンロードし編集できるようになります。
 
 ```
-git clone 
+git clone https://github.com/suneemon1/General_Handbook.wiki.git
 ```
 
 ## Wiki一覧
